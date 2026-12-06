@@ -1,0 +1,26 @@
+name: Deploy We Know John
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Prepare site files
+        run: |
+          test -f index.html
+          test -f news/index.html
+          mkdir -p "$RUNNER_TEMP/wkj-site"
+          rsync -a --exclude='.git/' --exclude='.github/' --exclude='README.md' ./ "$RUNNER_TEMP/wkj-site/"
+      - uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy ${{ runner.temp }}/wkj-site --project-name=we-know-john --branch=main
