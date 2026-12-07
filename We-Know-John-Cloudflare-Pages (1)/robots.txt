@@ -4,4 +4,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://we-know-john.pages.dev/sitemap.xml
+Sitemap: https://weknowjohn.com/sitemap.xml
