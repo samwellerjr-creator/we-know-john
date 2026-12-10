@@ -1,0 +1,6 @@
+/* Clive belongs in the Music banner, not alongside its controls. */
+.clive-music-banner{display:grid;grid-template-columns:minmax(0,1fr) minmax(175px,25%);align-items:center;gap:clamp(24px,5vw,70px)}
+.clive-music-banner-copy{min-width:0}
+.clive-music-banner-art{justify-self:end;width:min(100%,260px);min-height:216px;display:grid;place-items:center;padding:18px;background:var(--ink);border-radius:10px}
+.clive-music-banner-art img{display:block;width:clamp(120px,14vw,172px);max-width:100%;height:auto;pointer-events:none}
+@media(max-width:600px){.clive-music-banner{grid-template-columns:minmax(0,1fr);gap:20px}.clive-music-banner-art{justify-self:start;width:min(100%,210px);min-height:0;padding:12px}.clive-music-banner-art img{width:115px}}
