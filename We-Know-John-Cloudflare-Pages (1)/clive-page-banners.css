@@ -1,0 +1,9 @@
+/* Decorative transparent art, kept clear of links and buttons. */
+.clive-page-banner{display:grid;align-items:center;gap:clamp(16px,5.5vw,72px)}
+.clive-page-banner--left{grid-template-columns:clamp(100px,16vw,210px) minmax(0,1fr)}
+.clive-page-banner--right{grid-template-columns:minmax(0,1fr) clamp(100px,17vw,225px)}
+.clive-page-banner-copy{min-width:0}
+.clive-page-banner-art{display:block;justify-self:center;width:100%;height:auto;pointer-events:none}
+.clive-page-banner--left .clive-page-banner-art{max-width:165px}
+.clive-page-banner--right .clive-page-banner-art{max-width:205px}
+@media(max-width:600px){.clive-page-banner{gap:clamp(10px,4vw,22px)}.clive-page-banner--left{grid-template-columns:clamp(67px,24vw,125px) minmax(0,1fr)}.clive-page-banner--right{grid-template-columns:minmax(0,1fr) clamp(76px,26vw,132px)}.clive-page-banner h1{font-size:clamp(2.05rem,8.5vw,3.2rem);overflow-wrap:normal}.clive-page-banner p{font-size:clamp(.9rem,3.6vw,1.05rem);line-height:1.4}}
