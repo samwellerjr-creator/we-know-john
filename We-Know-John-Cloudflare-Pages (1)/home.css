@@ -9,6 +9,3 @@
 @media (min-width:761px) and (max-width:1000px){.shell{width:calc(100% - 72px)}.hero{gap:24px;min-height:390px}.hero h1{font-size:clamp(55px,8.1vw,87px)}}
 @media(max-width:760px){.nav{gap:5px}.nav nav{gap:9px}.nav nav a.nav-news{display:none}.hero figure{aspect-ratio:1.64}.hero h1{font-size:clamp(46px,15vw,90px)}.gig{grid-template-columns:58px minmax(0,1fr) auto}.ticket{padding-inline:8px;gap:4px}.ticket span{display:none}.foot{gap:8px;padding-block:12px}.foot-links{gap:10px}}
 @media(max-width:350px){.nav nav{gap:6px;font-size:11px}.nav .book{padding-inline:6px}.hero h1{font-size:14vw}}
-
-/* Stacked band mark */
-.nav-row .wordmark--art,.nav .wordmark--art{display:block;flex:0 0 auto;padding-block:7px}.wordmark--art img{display:block;width:68px;height:auto}@media(max-width:760px){.wordmark--art img{width:60px}.nav-row .wordmark--art,.nav .wordmark--art{padding-block:5px}}
