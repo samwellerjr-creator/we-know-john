@@ -1,0 +1,16 @@
+/* Clive: decorative artwork only; navigation and ticket links stay independent. */
+.clive-art{display:block;max-width:100%;height:auto;pointer-events:none}
+.clive-gig-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px}
+.clive-ticket-art{width:52px;flex:none}
+.clive-feature-copy{display:grid;grid-template-columns:minmax(0,1fr) min(25%,105px);gap:12px;align-items:center;min-width:0}
+.clive-music-art{width:100%}
+.clive-footer{flex-wrap:wrap}
+.clive-footer-end{display:flex;align-items:center;gap:10px}
+.clive-footer-end a{display:inline-flex;align-items:center;gap:4px;min-height:44px;white-space:nowrap}
+.clive-footer-edge{display:flex;width:62px;border-bottom:1px solid var(--line);justify-content:center}
+.clive-footer-art{width:47px;margin-bottom:-2px}
+.clive-not-found{min-height:calc(100svh - 85px);display:grid;grid-template-columns:minmax(0,1fr) minmax(100px,220px);align-content:center;align-items:center;gap:clamp(18px,8vw,100px);max-width:960px;padding-block:30px}
+.clive-not-found h1{font:700 clamp(48px,9vw,106px)/.95 var(--display);letter-spacing:-.025em;text-transform:uppercase;margin:0 0 12px}
+.clive-not-found p:not(.eyebrow){color:var(--muted);margin:0 0 20px}
+.clive-error-art{width:100%;max-width:190px;justify-self:center}
+@media(max-width:760px){.clive-ticket-art{width:37px}.clive-gig-actions{gap:6px}.clive-gig-actions .ticket{min-height:44px}.clive-feature-copy{grid-template-columns:minmax(0,1fr) min(24%,80px)}.clive-footer-end{margin-left:auto}.clive-footer-edge{width:51px}.clive-footer-art{width:39px}.clive-not-found{grid-template-columns:minmax(0,1fr) 92px;gap:12px}}
