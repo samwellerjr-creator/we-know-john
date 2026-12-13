@@ -1,2 +1,17 @@
-/* Stacked band mark */
-.nav-row .wordmark--art,.nav .wordmark--art{display:block;flex:0 0 auto;padding-block:7px}.wordmark--art img{display:block;width:68px;height:auto}@media(max-width:760px){.wordmark--art img{width:60px}.nav-row .wordmark--art,.nav .wordmark--art{padding-block:5px}}
+/* Official horizontal header mark and stacked homepage sign-off. */
+.nav-row .wordmark--art,.nav .wordmark--art{
+  display:flex;align-items:center;flex:0 1 212px;min-width:0;min-height:44px;
+  max-width:44%;padding-block:6px
+}
+.wordmark--art img{display:block;width:100%;height:auto}
+.home-stacked-mark{
+  display:grid;place-items:center;padding-block:clamp(30px,5vw,64px);
+  border-bottom:1px solid var(--line)
+}
+.home-stacked-mark img{display:block;width:clamp(165px,37vw,248px);max-width:100%;height:auto}
+@media(max-width:760px){
+  .nav-row .wordmark--art,.nav .wordmark--art{flex-basis:clamp(110px,38vw,164px)}
+}
+@media(max-width:450px){
+  .nav-row .wordmark--art{flex:0 0 auto;width:146px;max-width:100%}
+}
